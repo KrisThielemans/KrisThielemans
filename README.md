@@ -1,4 +1,6 @@
-## Hi there 👋
+## Kris Thielemans 👋
+
+I'm Professor in Medical Imaging Physics at UCL, see my [UCL profile](https://profiles.ucl.ac.uk/39189-kris-thielemans) for more information. My work mainly relates to quantitative tomographic imaging and I am a strong advocate of open science and open source software. I lead several open source projects and am PI of the Collaborative Computational Project in Synergistic Reconstruction for Biomedical Imaging, CCP SyneRBI, [website](https://www.ccpsynerbi.ac.uk/), [GitHub org](https://github.com/SyneRBI/). I am also co-lead of the Emission Tomography Standardization Initiative, ETSI, [website](https://etsinitiative.org/), [ETSI's GitHub org](https://github.com/ETSInitiative).
 
 <!--
 **KrisThielemans/KrisThielemans** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
